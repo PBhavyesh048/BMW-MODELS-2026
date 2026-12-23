@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.vercel/
+.env*
+node_modules/
+*.log
+*.tmp
+*.swp
+~$*
+*.zip
+__pycache__/
